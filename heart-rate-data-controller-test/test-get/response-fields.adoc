@@ -1,8 +1,0 @@
-|===
-|Path|Type|Description
-
-|`items`
-|`Array`
-|User's heart rate data array in minutes, every minute default is 0 254 255
-
-|===

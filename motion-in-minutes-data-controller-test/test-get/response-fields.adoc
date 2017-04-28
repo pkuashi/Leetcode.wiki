@@ -1,8 +1,0 @@
-|===
-|Path|Type|Description
-
-|`items`
-|`Array`
-|User's activity/sleep motion data array in minutes
-
-|===
