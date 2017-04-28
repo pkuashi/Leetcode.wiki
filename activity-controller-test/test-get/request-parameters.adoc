@@ -1,0 +1,13 @@
+|===
+|Parameter|Description
+
+|`startDate`
+|Start Date e.g.2016-08-01
+
+|`endDate`
+|End Date e.g.2016-08-05
+
+|`interval`
+|daily/hourly
+
+|===

@@ -1,0 +1,4 @@
+[source,bash]
+----
+$ http GET 'https://api-open.huami.com/users/-/motionInMinute?startDate=2016-08-05&endDate=2016-08-06' 'Authorization:Bearer TAQEBAAAAAC7iIWnqI4uE6UgCUiBRg887o9H48QS3IhW5b8c4aJQtyn2ED73TeJKxhWhxVg5+e5lM8Gv5il9FWbQjG5rDKCVnLZ2VGxqrcj6pcAXrLmOQeTePl9dF507jX3awUjQ9RIi7PQhD5MzOlvNIciBhy6hrxU2u5pLt0uTWTJC36blvkwAmdZXQwIpxz2cJPfgTKWGGM1v4IT8uWkYRMWnvYUWOXoPvubp7MRRdVPyngtcbq3aAYCMMmbHilZs8x/jALQ==' 'Accept:application/json' 'Content-Type:application/json'
+----

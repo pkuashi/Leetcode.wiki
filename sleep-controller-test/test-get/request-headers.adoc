@@ -1,0 +1,7 @@
+|===
+|Name|Description
+
+|`Authorization`
+|Auth credentials,The format should be assigned 'Bearer access_token'
+
+|===

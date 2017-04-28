@@ -1,0 +1,8 @@
+|===
+|Path|Type|Description
+
+|`items`
+|`Array`
+|User's sleep data array
+
+|===

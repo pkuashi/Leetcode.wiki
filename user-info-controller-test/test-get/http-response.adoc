@@ -1,0 +1,15 @@
+[source,http,options="nowrap"]
+----
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+Content-Length: 144
+
+{
+  "userId" : "1000000084",
+  "gender" : 1,
+  "height" : 170.0,
+  "weight" : 72.5,
+  "nickName" : "Huhd",
+  "avatar" : "http://www.baidu.com"
+}
+----
